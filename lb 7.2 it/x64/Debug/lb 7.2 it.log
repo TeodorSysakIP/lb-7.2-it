@@ -1,0 +1,7 @@
+﻿  lb 7.2 it.cpp
+D:\lb AP\lb 7.2 it\lb 7.2 it\lb 7.2 it.cpp(1,1): error C3872: 'U+201a': this character is not allowed in an identifier
+D:\lb AP\lb 7.2 it\lb 7.2 it\lb 7.2 it.cpp(1,23): error C3872: 'U+b0': this character is not allowed in an identifier
+D:\lb AP\lb 7.2 it\lb 7.2 it\lb 7.2 it.cpp(1,1): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+D:\lb AP\lb 7.2 it\lb 7.2 it\lb 7.2 it.cpp(1,23): error C2146: syntax error: missing ';' before identifier 'РїСЂРѕРіСЂР°РјРё'
+D:\lb AP\lb 7.2 it\lb 7.2 it\lb 7.2 it.cpp(1,63): error C3872: 'U+201a': this character is not allowed in an identifier
+D:\lb AP\lb 7.2 it\lb 7.2 it\lb 7.2 it.cpp(4,10): error C1083: Cannot open include file: 'pch.h': No such file or directory
